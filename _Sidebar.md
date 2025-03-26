@@ -1,0 +1,20 @@
+| SL.NO | NAME | USN | ROLLNO |
+| ------------ | ------------ | ----------- | ------------ |
+| 1. | AYAN SOLAD | 01FE24BME004 | 704 |
+| 2. | RUDRAGOUDA PATIL | 01FE24BME005 | 705 |
+| 3. | RUHEL AHMED | 01FE24BME009 | 709 |
+| 4. | ADITI VIBHUTI | 01FE24BME021 | 720 |
+| 5. | ARFAANJUM KHAN | 01FE24BME022 | 721 |
+
+DIV-G
+
+
+
+
+TEAM NO-7
+
+
+
+
+
+TEMA GUIDE : HAYAVADAN KULKARNI
