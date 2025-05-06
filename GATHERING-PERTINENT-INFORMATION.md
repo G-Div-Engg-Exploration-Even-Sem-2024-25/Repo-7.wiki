@@ -12,9 +12,9 @@ Need statement : Automatic Cradle
 | 8.  | How many rocking motions should be perform per minute? | At least 2 rocking motion per minute | function |
 | 9.  | what should be the maximum production cost? | Should not exceed the budget of 5K | function |
 | 10. | What should be the cradle's life span? | Atleast 3 years of life span | function |
-| 11. | Should the cradle have an automatic rocking mechanism? | It should provide automated rocking motions.| constraint |
+| 11. | Should the cradle have an automatic rocking mechanism? | It should provide automated rocking motions | constraint |
 | 12. | Should the cradle detect the baby's movement? | Yes it should detect and respond to the baby movements | constraint |
-| 13. | Should the cradle have an emergency stop function? | Yes , for safety reasons\| constraint |
+| 13. | Should the cradle have an emergency stop function? | Yes , for safety reasons | constraint |
 | 14. | Should the cradle have an automatic soothing feature? | Yes, it should have music or vibration to calm the baby | constraint |
 | 15. |Should the cradle include a night light ? | Yes ,for a soft glow in dark | constraint |
 
