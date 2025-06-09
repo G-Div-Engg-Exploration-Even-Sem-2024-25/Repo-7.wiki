@@ -13,3 +13,15 @@
 
 **Activity 3: Morphological chart**
 ![Screenshot (32)](https://github.com/user-attachments/assets/591dd747-c24a-4f3e-ae19-7d2d5102e904)
+
+**Activity 4: concept design**
+|Serial No | subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
+|------|------|------|------|------|------|------
+| 1 |  Automated Rocking Motion | Motorized mechanism | Manual rocking | Motorized mechanism |
+| 2 |  Safety features | Auto-stop function | Safety rails | Harness |
+| 3 |  Soothing features | Music player |  Music player | Nature sound |
+| 4 |  Comfort feature | hypoallergenic mattress | Spring-based mattress | Soft and breathable mattress |
+| 5 |  Frame work | plastic | metal | plastic |
+| 6 |  Mechanism | swing gear mechanism | linkage | slider crank mechanism |
+| 7 |  Title | High-Tech Smart Cradle | Budget-Friendly Cradle | Safety-First Cradle |
+
