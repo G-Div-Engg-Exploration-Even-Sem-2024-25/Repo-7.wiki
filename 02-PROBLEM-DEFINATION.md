@@ -18,3 +18,15 @@ Need statement : Automatic Cradle
 | 14. | Should the cradle have an automatic soothing feature? | Yes, it should have music or vibration to calm the baby | constraint |
 | 15. |Should the cradle include a night light ? | Yes ,for a soft glow in dark | constraint |
 
+
+Problem Definition Version 1.1: 
+Design an automatic cradle that ensures smooth and consistent rocking motion, is portable, provides a hygienic and safe environment for the baby, is user-friendly, and requires minimal maintenance
+
+
+Problem Definition Version 1.2:
+Design an automatic cradle that provides a safe, comfortable, and consistent rocking motion for infants. The cradle should be lightweight, with a maximum weight of 5 kg, and have compact dimensions of 1.5 ft × 1.5 ft × 1.5 ft for easy portability. It should perform at least 2 rocking motions per minute . The cradle should be durable with a lifespan of at least 3 years and constructed from non-toxic materials. Additionally, the maximum production cost should not exceed Rs. 5000.
+
+
+Problem Definition version 1.3:
+Design an automatic cradle that ensures a smooth and consistent rocking motion, is portable, provides a hygienic and safe environment for infants, is user-friendly, and requires minimal maintenance. The cradle must be lightweight, with a maximum weight of 5 kg, and have compact dimensions of 1.5 ft × 1.5 ft × 1.5 ft for easy portability. It should perform at least 2 rocking motions per minute and durable for at least 3 years. The cradle must be constructed from non-toxic materials, and the maximum production cost should not exceed Rs. 5000.
+Additionally, the cradle should provide a soothing and comfortable sleeping environment for infants  such as music or vibration, to calm the baby. It includes a sensor system to detect and respond to the baby’s movements. To ensure safety, the cradle must feature an emergency stop function. 
