@@ -17,11 +17,11 @@
 **Activity 4: concept design**
 |Serial No | subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4 | Concept 5 |
 |------|------|------|------|------|------|------
-| 1 |  Automated Rocking Motion | Motorized mechanism | Manual rocking | Motorized mechanism |
-| 2 |  Safety features | Auto-stop function | Safety rails | Harness |
-| 3 |  Soothing features | Music player |  Music player | Nature sound |
-| 4 |  Comfort feature | hypoallergenic mattress | Spring-based mattress | Soft and breathable mattress |
-| 5 |  Frame work | plastic | metal | plastic |
-| 6 |  Mechanism | swing gear mechanism | linkage | slider crank mechanism |
-| 7 |  Title | High-Tech Smart Cradle | Budget-Friendly Cradle | Safety-First Cradle |
+| 1 |  Automated Rocking Motion | Motorized mechanism | Manual rocking | Motorized mechanism | Pendulum | motorized mechanism |
+| 2 |  Safety features | Auto-stop function | Safety rails | Harness |  Lock mechanism | Safety rails |
+| 3 |  Soothing features | Music player |  Music player | Nature sound | Vibration mechanism | Music player |
+| 4 |  Comfort feature | hypoallergenic mattress | Spring-based mattress | Soft and breathable mattress |  Organic cotton mattress | soft and breathable mattress |
+| 5 |  Frame work | plastic | metal | plastic | metal | wood |
+| 6 |  Mechanism | swing gear mechanism | linkage | slider crank mechanism | linkage | Pendulum |
+| 7 |  Title | High-Tech Smart Cradle | Budget-Friendly Cradle | Safety-First Cradle | Comfort-Focused Cradle | Comfort-Focused Cradle |
 
