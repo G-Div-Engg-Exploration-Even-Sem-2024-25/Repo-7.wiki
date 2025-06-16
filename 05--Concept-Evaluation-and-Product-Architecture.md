@@ -24,7 +24,7 @@ Task 2 - Pugh Chart for the 5 Alternative Designs
 
 ![WhatsApp Image 2025-06-12 at 17 17 21_7b812128](https://github.com/user-attachments/assets/9893cbff-58f4-4340-9610-295d4b75c1dc)
 
-![WhatsApp Image 2025-06-12 at 17 17 21_7b812128](https://github.com/user-attachments/assets/ff0f7880-b891-4063-8ed6-a59e185aa708)
+![WhatsApp Image 2025-06-16 at 19 59 34_ad78834b](https://github.com/user-attachments/assets/6a1092c2-d61b-41db-910b-4e04749a8b89)
 
 ![WhatsApp Image 2025-06-12 at 17 17 22_c46501c5](https://github.com/user-attachments/assets/edbc1e36-c83f-4aa1-8f83-15df684d7f37)
 
