@@ -40,8 +40,6 @@ Task 3: Justification for the Scores Given
 | | PORTABILITY | 2 |  The structure seems somewhat bulky, limiting ease of movement |
 | | AESTHETICS | 4 | The modern design and technology-based features add to its visual appeal |
 | | COST | 3 | The smart features increase the cost but still make it an affordable option compared to high-end alternatives |
-
-
 | 2 | SAFETY | 9 | Includes a safety toy sensor and safety rail, offering moderate protection but not as advanced as Design |
 | | COMFORT | 0 |  Lacks significant comfort-enhancing features such as vibration or sound integration |
 | | CONTROL | 5 | The manual rocking feature makes it less user-friendly compared to automated options |
@@ -49,8 +47,6 @@ Task 3: Justification for the Scores Given
 | | PORTABILITY | 0 | The crib structure is not very portable |
 | | AESTHETICS | -4 | A more basic and traditional design compared to others |
 | | COST | 6 | A budget-friendly design, making it an economical choice |
-
-
 | 3 | SAFETY | 9 | The structure appears stable, with features for baby safety, but lacks advanced detection or stopping mechanisms |
 | | COMFORT | 7 | Features like vibration and adjustable support provide good comfort for the baby |
 | | CONTROL | -5 | The controls are not as user-friendly as the first design, reducing convenience |
@@ -58,8 +54,6 @@ Task 3: Justification for the Scores Given
 | | PORTABILITY | -2 | Heavier and less portable compared to other models |
 | | AESTHETICS | 8 | Modern design with a sleek look, enhancing its visual appeal |
 | | COST | -6 | The added features make it expensive, leading to a negative cost score |
-
-
 | 4 | SAFETY | Datum |  |
 | | COMFORT | Datum |  |
 | | CONTROL | Datum |  |
@@ -67,8 +61,6 @@ Task 3: Justification for the Scores Given
 | | PORTABILITY | Datum |  |
 | | AESTHETICS | Datum |  |
 | | COST | Datum |  |
-
-
 | 5 | SAFETY | 4 | The design ensures a stable and secure structure, providing basic safety features |
 | | COMFORT | 7| Incorporates comfortable materials and a soothing mechanism for the baby |
 | | CONTROL | 2 |  Lacks advanced controls but remains functional with a simple interface |
